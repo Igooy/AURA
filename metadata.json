@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Synesthetic Wearable Showcase",
+  "description": "A premium, awards-worthy, highly interactive, and visually stunning digital products showcase styled with luxury minimalism and animated components.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
